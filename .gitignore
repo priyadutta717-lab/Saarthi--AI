@@ -1,0 +1,35 @@
+# Environment & Secret Files
+.env
+.env.*
+!.env.example
+*.env
+serviceAccountKey.json
+*.pem
+*.key
+
+# Frontend (React / Vite / npm)
+node_modules/
+dist/
+dist-ssr/
+build/
+.vite/
+*.local
+
+# Python Backend (FastAPI / Uvicorn)
+venv/
+.venv/
+env/
+ENV/
+.Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.mypy_cache/
+
+# Development Tools & OS Files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

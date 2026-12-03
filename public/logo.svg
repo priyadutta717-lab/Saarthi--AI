@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="saarthiGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D9488" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#1E293B" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#14B8A6" />
+    </linearGradient>
+  </defs>
+  <!-- Background rounded soft squircle -->
+  <rect width="100" height="100" rx="28" fill="url(#saarthiGrad)" />
+  <!-- Protective Nurturing Caregiver Embrace & Wellness Spark -->
+  <path d="M50 20C33.4315 20 20 33.4315 20 50C20 66.5685 33.4315 80 50 80C56.1264 80 61.8152 78.1633 66.5594 75.021C64.4815 74.0041 62.5936 72.4839 61.0857 70.5284C58.1561 71.4725 54.1481 72 50 72C37.8497 72 28 62.1503 28 50C28 37.8497 37.8497 28 50 28C62.1503 28 72 37.8497 72 50C72 54.1481 71.4725 58.1561 70.5284 61.0857C72.4839 62.5936 74.0041 64.4815 75.021 66.5594C78.1633 61.8152 80 56.1264 80 50C80 33.4315 66.5685 20 50 20Z" fill="white" fill-opacity="0.2" />
+  <!-- Inner Heart / Leaf Symbol representing self-care & companionship -->
+  <path d="M50 36C44 28 32 30 32 42C32 54 48 66 50 67.5C52 66 68 54 68 42C68 30 56 28 50 36Z" fill="url(#leafGrad)" />
+  <!-- AI Sparkle dot -->
+  <circle cx="68" cy="30" r="5" fill="#38BDF8" />
+  <circle cx="68" cy="30" r="2.5" fill="#FFFFFF" />
+</svg>
