@@ -1,4 +1,4 @@
-# Saarthi – AI-Powered Caregiver Companion
+# Saarthi--AI – AI-Powered Caregiver Companion
 > **“Your health. Your balance. Your Saarthi.”**
 
 A modern, preventive healthcare and wellness companion designed specifically for caregivers to monitor their physical, emotional, and preventive wellness while caring for family members.
