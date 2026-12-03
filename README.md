@@ -266,15 +266,3 @@ This section provides comprehensive answers to critical technical questions comm
 > - **System Prompt Grounding:** Gemini is strictly instructed via system instructions: "You are a wellness companion, not a medical doctor. Never prescribe medications or diagnose diseases. Always refer to healthcare professionals for clinical symptoms."
 > - **Mandatory Non-Diagnostic Disclaimers:** All UI views (`BurnoutPage`, `HealthDebtPage`, `HealthInsightsPage`, `InsightsPage`) embed a standardized `<DisclaimerBanner />` and every JSON response includes an explicit disclaimer.
 > - **Granular Consent Matrix:** In `/guardian`, caregivers can independently permit or restrict access to their sleep, activity, or mood, while AI chat logs and personal health notes remain strictly private.
-
----
-
-## 👥 Project Team (Chitkara University)
-
-- **Priya Dutta** (2411981434)
-- **Nandini** (2411981366)
-- **Parianshi** (2411981400)
-- **Shaina** (2411981518)
-- **Guide:** Mr. Rinku Saini
-- **Subject:** Applied AI and Prototype Development
-- **Department:** School of Engineering and Technology, Chitkara University, Himachal Pradesh
